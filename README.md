@@ -9,3 +9,9 @@ In Feb of 2026, I quit my job and moved to NYC to go deeper on engineering and s
 Lately, I've been hacking at the recurse center on a radio positioning system for augmented reality(and other applications). See a fun video [here](https://x.com/aaaronwill/status/2133660509576822941). 
 
 You can find me on [twitter](https://x.com/aaaronwill), or reach out via email - youfoundaaron@gmail.com. 
+
+## Projects
+- musicMixer
+- voiceMixy
+- openUWB
+- particleArt
